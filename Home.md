@@ -186,10 +186,43 @@ $ mysql -u[user] -h[host] -p
     CREATE USER 'redmine'@'localhost' IDENTIFIED BY '[my_password]';
     GRANT ALL PRIVILEGES ON redmine.* TO 'redmine'@'localhost';
     ```
-  * 
-
-
-
+  * 依存関係のインストール
+    ``` text
+    $ gem install bundle
+    $ bundle install --without devolopment test
+    # システムではrmagickがない場合、エラーが出る。以下のコマンド
+    bundle install --without development test rmagick
+    ```
+  * データベース接続`config/database.yml`
+    ``` ruby
+    production:
+      adapter: mysql
+      database: redmine
+      host: localhost
+      username: redmine
+      password: my_password
+    ```
+   * pumaウェブサーバとNginXリバースプロキシ
+     * puma
+       ``` text
+       # redmine ディレクトリで
+       # Gemfile 追加して　gem "puma"
+       $ bundle install
+       ```
+       [puma設定ファイル]()
+     * Nginx
+       ``` text
+       $ apt-get install nginx
+       ```
+       [Nginx設定ファイル]()
+   * Redmine database migrate
+     ``` text
+     $ RAILS_ENV=production bundle exec rake db:migrate
+     ```
+    *最後　puma実行する
+    ``` text
+    $ bundle exec puma -e production --config config/puma.rb
+    ```
 
 
 
