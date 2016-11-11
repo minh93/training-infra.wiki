@@ -204,6 +204,7 @@ $ mysql -u[user] -h[host] -p
     ```
    * pumaウェブサーバとNginXリバースプロキシ
      * puma
+
        ``` text
        # redmine ディレクトリで
        # Gemfile 追加して　gem "puma"
