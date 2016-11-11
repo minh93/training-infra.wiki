@@ -1,4 +1,11 @@
-# STEP1:仮想化
+#目次
+[STEP1:仮想化](#STEP1: 仮想化)
+[STEP2:DNS/Mail/ネットワーク](#STEP2:DNS/Mail/ネットワーク)
+[STEP3: アプリケーション](#STEP3: アプリケーション)
+[STEP:4 監視](#STEP:4 監視)
+[STEP1:仮想化](#STEP1: 仮想化)
+-----------------
+# STEP1: 仮想化
 ## 目的
 * Unix系のOSに慣れる
 * 各種ディストリビューションのインストーラーに慣れる
@@ -225,34 +232,28 @@ $ mysql -u[user] -h[host] -p
      ``` text
      $ RAILS_ENV=production bundle exec rake db:migrate
      ```
-    *最後　puma実行する
+   * 最後　puma実行する
 
-    ``` text
-    $ bundle exec puma -e production --config config/puma.rb
-    ```
+      ``` text
+      $ bundle exec puma -e production --config config/puma.rb
+      ```
 
+# STEP:4 監視
+## 目的
+* `OSS` な監視ツールの種類をを把握する
+* 各種サーバーリソースの可視化とサービスの死活チェックの方法について理解を深める
+* 代表的な SNMP をはじめ `Nagios` / `Zabbix` / `Cacti` を構築、設定を行う
 
+## 出来たこと
 
+## 問題〜解決方法
 
+# STEP:5 OSS と devops とクラウド
+## 目的
+* `OSS` な監視ツールの種類をを把握する
+* 各種サーバーリソースの可視化とサービスの死活チェックの方法について理解を深める
+* 代表的な SNMP をはじめ `Nagios` / `Zabbix` / `Cacti` を構築、設定を行う
 
+## 出来たこと
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## 問題〜解決方法
