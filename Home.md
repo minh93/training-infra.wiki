@@ -180,6 +180,7 @@ $ mysql -u[user] -h[host] -p
 * Redmineインストール
   * ソースコードをダウンロードして[こちら](http://www.redmine.org/projects/redmine/wiki/Download)
   * 前のSQLサーバを使って
+
     ``` sql
     # redmineユーザを作成
     CREATE DATABASE redmine CHARACTER SET utf8;
@@ -187,6 +188,7 @@ $ mysql -u[user] -h[host] -p
     GRANT ALL PRIVILEGES ON redmine.* TO 'redmine'@'localhost';
     ```
   * 依存関係のインストール
+
     ``` text
     $ gem install bundle
     $ bundle install --without devolopment test
@@ -194,6 +196,7 @@ $ mysql -u[user] -h[host] -p
     bundle install --without development test rmagick
     ```
   * データベース接続`config/database.yml`
+
     ``` ruby
     production:
       adapter: mysql
@@ -212,15 +215,18 @@ $ mysql -u[user] -h[host] -p
        ```
        [puma設定ファイル]()
      * Nginx
+
        ``` text
        $ apt-get install nginx
        ```
        [Nginx設定ファイル]()
    * Redmine database migrate
+
      ``` text
      $ RAILS_ENV=production bundle exec rake db:migrate
      ```
     *最後　puma実行する
+
     ``` text
     $ bundle exec puma -e production --config config/puma.rb
     ```
