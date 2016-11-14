@@ -25,6 +25,7 @@ OSインストールしました。
 1. DNSサーバ構築、イントラネット内での名前解決の実現
 2. postfixを利用してメールサーバ構築、SMTP等への知識を深める
 3. iptables利用して簡易的なソフトウェアFirewall
+
 ## 出来たこと
 1. DNSサーバ構築ため
 * bind9を利用しました。
@@ -86,22 +87,16 @@ $TTL    604800
 50      IN      PTR     sid.demo.xyz.
 52      IN      PTR     mail.demo.xyz.
 ```
-## 問題-解決方法
-
-コマンド
-テーストのためこの以下
-```text
-$ service bind9 [start/stop/restart]
-$ dig @localhost [domain name]　DNSサーバーに対し問い合わせを行い、その応答結果を表示するコマンドです。
-$ nslookup [domain name] DNSサービスのトラブルシューティングの場合に必ずといってよいほど使われる、非常に基本的なコマンドである。
-```
 2. Postfix
+
 postfixサビースをインストール
 ``` text
 $ apt-get install postfix
 ```
 postfix設定したファイル　*/etc/postfix/main.cf* [link](https://github.com/minh93/training-infra/blob/master/postfix/main.cf)
+
 3. dovecotとウェブメールSquirrel
+
 *dovecot*
 ``` text
 $ apt-get install dovecot
@@ -148,12 +143,23 @@ $ apt-get install iptable-persistence
 ``` text
 $ telnet [address] [port]
 ```
+
 普段のポート
-| サービス      | ポート        |
+
+|サービス         | ポート         |
 | ------------- |:-------------:| 
 | ssh           | 22            | 
 | http          | 80~85         | 
 | dns           | 53            |
+
+## 問題-解決方法
+ コマンド
+ テーストのためこの以下
+```text
+$ service bind9 [start/stop/restart]
+$ dig @localhost [domain name]　DNSサーバーに対し問い合わせを行い、その応答結果を表示するコマンドです。
+$ nslookup [domain name] DNSサービスのトラブルシューティングの場合に必ずといってよいほど使われる、非常に基本的なコマンドである。
+```
 
 # <a name="step3"> STEP3: アプリケーション </a>
 ## 目的
