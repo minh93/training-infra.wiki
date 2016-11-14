@@ -136,7 +136,7 @@ $ ln -s /usr/share/squirrelmail /var/www/mail.demo.xyz/squirrelmail
 ```
 apacheサービスを再起動
 他の設定ファイル 
-[squirrelとapache](link)
+[squirrelとapache]()
 3. iptable
 ``` text
 # インストール
