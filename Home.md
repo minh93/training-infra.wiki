@@ -1,12 +1,12 @@
-#目次
+# 目次
 -----------------
-[STEP1:仮想化](#STEP1: 仮想化)
-[STEP2:DNS/Mail/ネットワーク](#STEP2:DNS/Mail/ネットワーク)
-[STEP3:アプリケーション](#STEP3: アプリケーション)
-[STEP4:監視](#STEP:4 監視)
-[STEP1:仮想化](#STEP1: 仮想化)
------------------
-# STEP1: 仮想化
+ + [STEP1: 仮想化](#step1)
+ + [STEP2: DNS/Mail/ネットワーク化](#step2)
+ + [STEP3: アプリケーション](#step3)
+ + [STEP4: 監視](#step4)
+ + [STEP5: OSS と devops とクラウド](#step5)
+
+# <a name="step1">STEP1: 仮想化</a>
 ## 目的
 * Unix系のOSに慣れる
 * 各種ディストリビューションのインストーラーに慣れる
@@ -20,7 +20,7 @@ OSインストールしました。
 
 ## 問題-解決方法
 
-# STEP2:DNS/Mail/ネットワーク
+# <a name="step2"> STEP2:DNS/Mail/ネットワーク </a>
 ## 目的
 1. DNSサーバ構築、イントラネット内での名前解決の実現
 2. postfixを利用してメールサーバ構築、SMTP等への知識を深める
@@ -155,7 +155,7 @@ $ telnet [address] [port]
 | http          | 80~85         | 
 | dns           | 53            |
 
-# STEP3: アプリケーション
+# <a name="step3"> STEP3: アプリケーション </a>
 ## 目的
 * LAMPandR （`Linux` / `Apache` / `MySQL` / `PHP`/`Ruby`）な環境を構築し、各種ツールについての理解を深める
 * 代表的なアプリケーションサーバーをセットアップしてインターネットへ公開する
@@ -239,7 +239,7 @@ $ mysql -u[user] -h[host] -p
       $ bundle exec puma -e production --config config/puma.rb
       ```
 
-# STEP:4 監視
+# <a name="step4">STEP:4 監視</a>
 ## 目的
 * `OSS` な監視ツールの種類をを把握する
 * 各種サーバーリソースの可視化とサービスの死活チェックの方法について理解を深める
@@ -249,7 +249,7 @@ $ mysql -u[user] -h[host] -p
 
 ## 問題〜解決方法
 
-# STEP:5 OSS と devops とクラウド
+# <a name="step5"> STEP:5 OSS と devops とクラウド</a>
 ## 目的
 * `OSS` な監視ツールの種類をを把握する
 * 各種サーバーリソースの可視化とサービスの死活チェックの方法について理解を深める
