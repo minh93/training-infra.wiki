@@ -239,22 +239,26 @@ $ mysql -u[user] -h[host] -p
       $ bundle exec puma -e production --config config/puma.rb
       ```
 
-# <a name="step4">STEP:4 監視</a>
+# <a name="step4"> STEP:4 監視 </a>
 ## 目的
 * `OSS` な監視ツールの種類をを把握する
 * 各種サーバーリソースの可視化とサービスの死活チェックの方法について理解を深める
 * 代表的な SNMP をはじめ `Nagios` / `Zabbix` / `Cacti` を構築、設定を行う
 
 ## 出来たこと
-
+* `top`、`vmstat`、`iostat`、`free`、`netstat`コマンド利用方
+* `SNMP`概念を取得
+* `Zabbix`の構築、設定
 ## 問題〜解決方法
 
-# <a name="step5"> STEP:5 OSS と devops とクラウド</a>
+# <a name="step5"> STEP:5 OSS と devops とクラウド </a>
 ## 目的
 * `OSS` な監視ツールの種類をを把握する
-* 各種サーバーリソースの可視化とサービスの死活チェックの方法について理解を深める
-* 代表的な SNMP をはじめ `Nagios` / `Zabbix` / `Cacti` を構築、設定を行う
 
 ## 出来たこと
-
+* `Git`、`SubVersion`使えました。
+* chef を使ったサーバー構築とテスト
+  * `chef` を使って Web サーバーを構築してみた。
+  * 構築した Web サーバーに対して `serverspec` を使って `cookbook`     通りに構築出来ているかテストしてみる
+* AWS を触ってみた。 
 ## 問題〜解決方法
