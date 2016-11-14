@@ -100,7 +100,7 @@ postfixサビースをインストール
 ``` text
 $ apt-get install postfix
 ```
-postfix設定したファイル　*/etc/postfix/main.cf*
+postfix設定したファイル　*/etc/postfix/main.cf* [link](https://github.com/minh93/training-infra/blob/master/postfix/main.cf)
 3. dovecotとウェブメールSquirrel
 *dovecot*
 ``` text
@@ -123,7 +123,7 @@ $ apt-get install apache2
 ```
 Apache設定
 ``` xml
-ServerAdmin webmaster@demo.xyz
+ServerAdmin webmaster@demo.xyz #なくてもいい
 ServerName mail.demo.xyz
 DocumentRoot /var/www/mail.demo.xyz/squirrelmail
 ```
@@ -143,7 +143,7 @@ apacheサービスを再起動
 $ apt-get install iptable-persistence
 ```
 *設定ファイル /etc/iptables/rules.v4[6]*
-[設定ファイル]()
+[設定ファイル](https://github.com/minh93/training-infra/blob/master/iptables/rules.v4)
 *デバッグコマンド*
 ``` text
 $ telnet [address] [port]
@@ -227,7 +227,7 @@ $ mysql -u[user] -h[host] -p
        ``` text
        $ apt-get install nginx
        ```
-       [Nginx設定ファイル]()
+       [Nginx設定ファイル](https://github.com/minh93/training-infra/blob/master/nginx/conf.d/redmine_demo.conf)
    * Redmine database migrate
 
      ``` text
@@ -259,6 +259,6 @@ $ mysql -u[user] -h[host] -p
 * `Git`、`SubVersion`使えました。
 * chef を使ったサーバー構築とテスト
   * `chef` を使って Web サーバーを構築してみた。
-  * 構築した Web サーバーに対して `serverspec` を使って `cookbook`     通りに構築出来ているかテストしてみる
+  * 構築した Web サーバーに対して `serverspec` を使って `cookbook`通りに構築出来ているかテストしてみる
 * AWS を触ってみた。 
 ## 問題〜解決方法
